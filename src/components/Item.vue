@@ -21,25 +21,41 @@ const settings = useSettingsStore();
       <div
         :class="[
           'absolute -top-28 -left-24 w-48 h-48 opacity-40',
-          [settings.grayscale ? 'bg-shadow-circle-grayscale' : 'bg-shadow-circle'],
+          [
+            settings.grayscale
+              ? 'bg-shadow-circle-grayscale'
+              : 'bg-shadow-circle',
+          ],
         ]"
       ></div>
       <div
         :class="[
           'absolute -top-14 -left-12 w-48 h-48 opacity-20',
-          [settings.grayscale ? 'bg-shadow-circle-grayscale' : 'bg-shadow-circle'],
+          [
+            settings.grayscale
+              ? 'bg-shadow-circle-grayscale'
+              : 'bg-shadow-circle',
+          ],
         ]"
       ></div>
       <div
         :class="[
           'absolute -bottom-12 -right-7 w-44 h-44 opacity-25',
-          [settings.grayscale ? 'bg-shadow-circle-grayscale' : 'bg-shadow-circle'],
+          [
+            settings.grayscale
+              ? 'bg-shadow-circle-grayscale'
+              : 'bg-shadow-circle',
+          ],
         ]"
       ></div>
       <div
         :class="[
           'absolute -bottom-16 -right-14 w-48 h-48 opacity-15',
-          [settings.grayscale ? 'bg-shadow-circle-grayscale' : 'bg-shadow-circle'],
+          [
+            settings.grayscale
+              ? 'bg-shadow-circle-grayscale'
+              : 'bg-shadow-circle',
+          ],
         ]"
       ></div>
     </div>
@@ -49,7 +65,11 @@ const settings = useSettingsStore();
       <div
         :class="[
           'py-0.5 px-1.5 rounded uppercase tracking-widest',
-          [settings.grayscale ? 'bg-white text-black' : 'bg-main text-mainText'],
+          [
+            settings.grayscale
+              ? 'bg-white text-black'
+              : 'bg-main text-mainText',
+          ],
         ]"
       >
         {{ toast.tag }}
